@@ -7,7 +7,7 @@ from aiogram.client.default import DefaultBotProperties
 
 # === НАСТРОЙКИ ===
 BOT_TOKEN = "8338569523:AAF_VO5v1qfG1j6kLLh0KrU8Hten2IR8CgQ"
-CHANNEL = "@proverka_film"  # ИЛИ числовой -100xxxxxxxxxx для приватного
+CHANNEL = "@edelline"  # ИЛИ числовой -100xxxxxxxxxx для приватного
 OWNER_ID = 283314331             # ваш User ID (число)
 INFO_TEXT = 'Название: сериал «ОА» (2016)'
 
